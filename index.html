@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeeJay Don Best Collections | Wear the Vibe</title>
+    <meta name="description" content="Discover TeeJay Don's fashion collections - modern, fashion-forward, streetwear-inspired clothing. Wear the vibe with our exclusive designs.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="TeeJay Don Best Collections | Wear the Vibe">
+    <meta property="og:description" content="Modern, fashion-forward, streetwear-inspired clothing collections. Wear the vibe.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1566206091558-7f218b696731?w=1200&h=630&fit=crop">
+    <meta property="og:url" content="https://teejaydon.com">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TeeJay Don Best Collections">
+    <meta name="twitter:description" content="Modern, fashion-forward, streetwear-inspired clothing collections. Wear the vibe.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1566206091558-7f218b696731?w=1200&h=630&fit=crop">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #000000;
+            --accent: #0066ff;
+            --accent-dark: #0044aa;
+            --accent-light: #0099ff;
+            --vibrant-blue: #0095ff;
+            --vibrant-blue-dark: #0077cc;
+            --vibrant-blue-light: #00aaff;
+            --black: #111111;
+            --white: #ffffff;
+            --gray-100: #f5f5f5;
+            --gray-200: #eeeeee;
+            --gray-700: #444444;
+            --glass-bg: rgba(255, 255, 255, 0.15);
+            --glass-border: rgba(255, 255, 255, 0.18);
+            --glass-shadow: rgba(0, 0, 0, 0.1);
+            --bento-bg: rgba(0, 102, 255, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            color: var(--black);
+            background: linear-gradient(135deg, var(--black) 0%, var(--vibrant-blue-dark) 100%);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, var(--white), var(--vibrant-blue-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            color: var(--white);
+        }
+        
+        h3 {
+            font-size: 1.8rem;
+            color: var(--white);
+        }
+        
+        p {
+            margin-bottom: 1rem;
+            color: var(--gray-200);
+        }
+        
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        /* Glassmorphism effect */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 var(--glass-shadow);
+            border-radius: 1rem;
+        }
+        
+        /* Bento grid layout */
+        .bento-section {
+            padding: 2rem 0;
+        }
+        
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 250px);
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .bento-item {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            opacity: 0;
+        }
+        
+        .bento-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+            background: linear-gradient(45deg, var(--vibrant-blue), var(--vibrant-blue-dark));
+            transform: translateX(-50px);
+        }
+        
+        .bento-item:nth-child(2) {
+            grid-column: span 1;
+            background: linear-gradient(45deg, var(--vibrant-blue-light), var(--accent));
+            opacity: 0;
+        }
+        
+        .bento-item:nth-child(3) {
+            grid-column: span 1;
+            background: linear-gradient(45deg, var(--accent-dark), var(--vibrant-blue));
+            transform: translateX(50px);
+        }
+        
+        .bento-item:nth-child(4) {
+            grid-column: span 2;
+            background: linear-gradient(45deg, var(--vibrant-blue), var(--accent-light));
+            transform: translateX(50px);
+        }
+        
+        .bento-item:nth-child(5) {
+            grid-column: span 1;
+            background: linear-gradient(45deg, var(--accent), var(--vibrant-blue-dark));
+            transform: translateY(50px);
+        }
+        
+        .bento-item:nth-child(6) {
+            grid-column: span 1;
+            background: linear-gradient(45deg, var(--vibrant-blue-dark), var(--accent-light));
+            transform: translateY(-50px);
+        }
+        
+        .bento-item.animate {
+            opacity: 1;
+            transform: translateX(0) translateY(0) !important;
+            transition: all 0.8s ease-out;
+        }
+        
+        .bento-item.fade-in {
+            opacity: 1;
+            transition: opacity 1s ease-out;
+        }
+        
+        .bento-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .bento-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: var(--white);
+            z-index: 2;
+        }
+        
+        .bento-item:hover .bento-image {
+            transform: scale(1.1);
+        }
+        
+        .bento-item:hover {
+            transform: translateY(-5px) !important;
+            box-shadow: 0 15px 30px rgba(0, 119, 255, 0.4);
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .modal.active {
+            display: flex;
+            opacity: 1;
+        }
+        
+        .modal-content {
+            background: var(--black);
+            padding: 2rem;
+            border-radius: 1.5rem;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            border: 1px solid var(--vibrant-blue);
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 2001;
+        }
+        
+        .modal-image {
+            width: 100%;
+            border-radius: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 0;
+            transition: all 0.4s ease;
+        }
+        
+        header.scrolled {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 1rem 0;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 2rem;
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--vibrant-blue);
+        }
+        
+        .tagline {
+            font-size: 1rem;
+            margin-left: 1rem;
+            font-weight: 500;
+            color: var(--gray-200);
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-link {
+            font-weight: 500;
+            color: var(--white);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--vibrant-blue);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--white);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 5rem;
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+        }
+        
+        .hero-content {
+            flex: 1;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s forwards 0.5s;
+            padding: 2rem;
+        }
+        
+        .hero-image {
+            flex: 1;
+            opacity: 0;
+            transform: translateX(50px);
+            animation: fadeInRight 1s forwards 0.8s;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .morphic-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.7;
+        }
+        
+        .shape-1 {
+            width: 400px;
+            height: 400px;
+            background: var(--vibrant-blue);
+            top: -100px;
+            left: -100px;
+            animation: float 15s infinite ease-in-out;
+        }
+        
+        .shape-2 {
+            width: 600px;
+            height: 600px;
+            background: var(--accent-light);
+            bottom: -200px;
+            right: -200px;
+            animation: float 18s infinite ease-in-out reverse;
+        }
+        
+        .shape-3 {
+            width: 300px;
+            height: 300px;
+            background: var(--accent);
+            top: 50%;
+            left: 40%;
+            animation: float 12s infinite ease-in-out;
+        }
+        
+        .hero h1 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: var(--vibrant-blue);
+            color: white;
+            text-decoration: none;
+            border-radius: 2rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: -100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: all 0.5s ease;
+        }
+        
+        .btn:hover::after {
+            left: 100%;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            background: var(--vibrant-blue-light);
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+        }
+        
+        .btn-accent:hover {
+            background: var(--accent-light);
+        }
+        
+        .social-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .social-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            border: 1px solid var(--glass-border);
+        }
+        
+        .social-btn:hover {
+            transform: scale(1.1) translateY(-5px);
+            color: var(--vibrant-blue);
+            background: var(--white);
+            box-shadow: 0 5px 15px rgba(0, 119, 255, 0.4);
+        }
+        
+        /* Collection Section */
+        .collection {
+            padding: 6rem 0;
+            position: relative;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+            color: var(--white);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--vibrant-blue);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .product-card {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s ease;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        
+        .product-card.animate {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 0.8s ease-out;
+        }
+        
+        .product-card:nth-child(odd) {
+            transform: translateX(-30px);
+        }
+        
+        .product-card:nth-child(even) {
+            transform: translateX(30px);
+        }
+        
+        .product-card.animate {
+            transform: translateX(0);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0, 119, 255, 0.3);
+        }
+        
+        .product-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+        
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+        
+        .product-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            padding: 1.5rem;
+            color: white;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+        
+        /* Contact Form */
+        .contact {
+            padding: 6rem 0;
+            background: rgba(0, 0, 0, 0.3);
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+            font-weight: 500;
+        }
+        
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--glass-border);
+            border-radius: 0.5rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: var(--white);
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--vibrant-blue);
+            box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.2);
+        }
+        
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 6rem 0;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.3);
+        }
+        
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            text-align: left;
+        }
+        
+        .about p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .about-highlight {
+            padding: 1.5rem;
+            border-radius: 1rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+        }
+        
+        .about-highlight h3 {
+            color: var(--vibrant-blue);
+            margin-bottom: 1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 4rem 0 2rem;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .footer-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .footer-logo.animate {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 0.8s ease-out;
+        }
+        
+        .footer-logo span {
+            color: var(--vibrant-blue);
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .footer-social.animate {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 0.8s ease-out 0.2s;
+        }
+        
+        .footer-social a {
+            color: white;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-social a:hover {
+            color: var(--vibrant-blue);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+            color: #999;
+            margin-top: 2rem;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .copyright.animate {
+            opacity: 1;
+            transform: translateY(0);
+            transition: all 0.8s ease-out 0.4s;
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            33% {
+                transform: translateY(-20px) rotate(120deg);
+            }
+            66% {
+                transform: translateY(20px) rotate(240deg);
+            }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .bento-grid {
+                grid-template-columns: repeat(6, 300px);
+                grid-template-rows: repeat(2, 250px);
+                overflow-x: auto;
+                padding: 1rem 0.5rem;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+            }
+            
+            .bento-grid::-webkit-scrollbar {
+                display: none;
+            }
+            
+            .bento-item {
+                scroll-snap-align: start;
+                min-width: 300px;
+            }
+            
+            .bento-item:nth-child(2) {
+                grid-column: span 1;
+            }
+            
+            .bento-item:nth-child(3) {
+                grid-column: span 1;
+            }
+            
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-content, .hero-image {
+                flex: none;
+                width: 100%;
+            }
+            
+            .hero-image {
+                margin-top: 2rem;
+            }
+            
+            .social-buttons {
+                justify-content: center;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                flex-direction: column;
+                background: rgba(0, 0, 0, 0.9);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                width: 100%;
+                padding: 2rem;
+                transition: all 0.4s ease;
+                z-index: 999;
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .bento-grid {
+                grid-template-columns: repeat(6, 280px);
+                grid-template-rows: repeat(2, 220px);
+            }
+            
+            .bento-item {
+                min-width: 280px;
+            }
+            
+            .bento-content {
+                padding: 1rem;
+            }
+            
+            .bento-content h3 {
+                font-size: 1.5rem;
+            }
+            
+            .bento-content p {
+                font-size: 0.9rem;
+            }
+            
+            .logo {
+                font-size: 1.5rem;
+            }
+            
+            .tagline {
+                display: none;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .btn {
+                padding: 0.6rem 1.2rem;
+            }
+            
+            .social-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">TeeJay<span>Don</span> <span class="tagline">Wear the Vibe</span></a>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">☰</button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#collection" class="nav-link">Collections</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="morphic-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content glass">
+                <h1>Elevate Your Style with Our Latest Collections</h1>
+                <p>Discover unique streetwear-inspired fashion that lets you express your individuality and wear the vibe.</p>
+                <a href="#collection" class="btn btn-accent">Explore Collection</a>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHNob3BwaW5nJTIwYmFnfGVufDB8fDB8fHww" alt="Shopping Bag with TeeJay Don Products">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Section -->
+    <section class="bento-section">
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            <div class="bento-grid">
+                <div class="bento-item glass" data-modal="streetwear">
+                    <img src="https://i.pinimg.com/736x/25/b6/09/25b609dafecb1d61f914481c7e4e7f6f.jpg">
+                    <div class="bento-content">
+                        <h3>Streetwear</h3>
+                        <p>Urban-inspired pieces</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="shoes">
+                    <img src="https://ng.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/852694/1.jpg?2305" alt="Shoes Collection" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Shoes</h3>
+                        <p>Latest footwear</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="casual">
+                    <img src="https://images.unsplash.com/photo-1485145782098-4f5fd605a66b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Casual Collection" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Casual</h3>
+                        <p>Everyday outfits</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="accessories">
+                    <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1548&q=80" alt="Accessories Collection" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Accessories</h3>
+                        <p>Complete your look</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="new-arrivals">
+                    <img src="https://img.freepik.com/free-photo/medium-shot-smiley-woman-posing_23-2149442331.jpg?semt=ais_hybrid&w=740&q=80" alt="New Arrivals" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Professional Business Wears</h3>
+                        <p>Fresh styles, smart outfit</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="formal">
+                    <img src="https://www.moderngentlemanmagazine.com/wp-content/uploads/2024/11/Breezy-and-Cropped-650x865.jpg" alt="Formal Collection" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Formal</h3>
+                        <p>Elegant attire</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="summer">
+                    <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Summer Collection" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Summer</h3>
+                        <p>Bright & breezy</p>
+                    </div>
+                </div>
+                <div class="bento-item glass" data-modal="winter">
+                    <img src="https://i.pinimg.com/736x/2a/f7/21/2af72125f79fba8cbda35be48d0beeca.jpg" alt="Winter Collection" class="bento-image">
+                    <div class="bento-content">
+                        <h3>Winter</h3>
+                        <p>Cozy & warm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="container">
+            <h2 class="section-title">Latest Drops</h2>
+            <div class="products-grid">
+                <div class="product-card glass">
+                    <img src="https://www.apetogentleman.com/wp-content/uploads/2022/01/business-casual-guide-2.jpg" alt="Streetwear Collection" class="product-img">
+                    <div class="product-overlay">
+                        <h3>Mid-Size Business Casual Outfits</h3>
+                        <p>Limited edition</p>
+                    </div>
+                </div>
+                
+                <div class="product-card glass">
+                    <img src="https://images.unsplash.com/photo-1581338834647-b0fb40704e21?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=634&q=80" alt="Summer Collection" class="product-img">
+                    <div class="product-overlay">
+                        <h3>Summer Vibes</h3>
+                        <p>Fresh designs</p>
+                    </div>
+                </div>
+                
+                <div class="product-card glass">
+                    <img src="https://static.tildacdn.com/tild3865-6135-4933-b864-626532336266/DALLE_2023-12-08_230.png" alt="Casual Wear" class="product-img">
+                    <div class="product-overlay">
+                        <h3>Casual Essentials</h3>
+                        <p>Modern Business</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About TeeJay Don</h2>
+            <div class="about-content glass">
+                <p>TeeJay Don Best Collections is a premium fashion brand that emerged from the vibrant streets of Kaduna, Nigeria. Founded in 2018 by fashion enthusiast Tijani Adewale, our brand has quickly become synonymous with quality, style, and innovation in the African fashion industry.</p>
+                
+                <p>We specialize in creating unique streetwear-inspired collections that blend traditional African aesthetics with contemporary global trends. Each piece is carefully crafted to tell a story and celebrate the rich cultural heritage of Nigeria while embracing modern fashion sensibilities.</p>
+                
+                <p>Our mission is to empower individuals to express their unique identities through fashion. We believe that clothing is more than just fabric - it's a form of self-expression, a statement of identity, and a celebration of culture.</p>
+                
+                <div class="about-highlights">
+                    <div class="about-highlight">
+                        <h3>Our Vision</h3>
+                        <p>To become Africa's leading fashion brand, recognized globally for innovation, quality, and cultural authenticity.</p>
+                    </div>
+                    
+                    <div class="about-highlight">
+                        <h3>Our Materials</h3>
+                        <p>We use only the highest quality fabrics, sourced sustainably and ethically from local producers.</p>
+                    </div>
+                    
+                    <div class="about-highlight">
+                        <h3>Community Impact</h3>
+                        <p>We support local artisans and provide employment opportunities in underserved communities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Contact Form -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form glass">
+                <div class="form-group">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" id="name" class="form-input" placeholder="Your name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" class="form-input" placeholder="Your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input type="text" id="subject" class="form-input" placeholder="Subject" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" class="form-textarea" placeholder="Your message" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">TeeJay<span>Don</span></div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <p class="copyright">© 2025 TeeJay Don Best Collections. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Collection Modals -->
+    <div class="modal" id="streetwear-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://i.pinimg.com/736x/25/b6/09/25b609dafecb1d61f914481c7e4e7f6f.jpg" class="modal-image">
+            <h3>Streetwear Collection</h3>
+            <p>Our streetwear collection draws inspiration from urban culture and contemporary fashion trends. Each piece is designed for comfort, style, and self-expression.</p>
+            <p>Featuring oversized hoodies, graphic tees, and tailored joggers, this collection is perfect for those who want to make a statement with their everyday wear.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="shoes-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://ng.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/82/852694/1.jpg?2305" alt="Shoes Collection" class="modal-image">
+            <h3>Shoes Collection</h3>
+            <p>Step up your style with our premium footwear collection. From sleek corporate shoes to casual sneakers, we have something for every occasion.</p>
+            <p>Our shoes are crafted with attention to detail, using high-quality materials that ensure both comfort and durability.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="casual-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://images.unsplash.com/photo-1485145782098-4f5fd605a66b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Casual Collection" class="modal-image">
+            <h3>Casual Collection</h3>
+            <p>Our casual collection offers comfortable yet stylish options for everyday wear. Designed with versatility in mind, these pieces can be dressed up or down for any occasion.</p>
+            <p>From relaxed-fit jeans to comfortable t-shirts and lightweight jackets, this collection has everything you need for a complete casual wardrobe.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="accessories-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1548&q=80" alt="Accessories Collection" class="modal-image">
+            <h3>Accessories Collection</h3>
+            <p>Complete your look with our carefully curated accessories collection. From statement jewelry to functional bags, our accessories are designed to elevate any outfit.</p>
+            <p>Each piece is crafted with attention to detail, using quality materials that ensure both style and durability.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="new-arrivals-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://img.freepik.com/free-photo/medium-shot-smiley-woman-posing_23-2149442331.jpg?semt=ais_hybrid&w=740&q=80" alt="New Arrivals" class="modal-image">
+            <h3>Professional Business Wears</h3>
+            <p>Discover our latest additions to the TeeJay Don collection. These fresh styles incorporate the newest trends while maintaining the quality and uniqueness our brand is known for.</p>
+            <p>From limited edition pieces to seasonal must-haves, our new arrivals Professional Business Wears section is constantly updated to keep your wardrobe current and stylish.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+
+    <div class="modal" id="formal-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://www.moderngentlemanmagazine.com/wp-content/uploads/2024/11/Breezy-and-Cropped-650x865.jpg" alt="Formal Collection" class="modal-image">
+            <h3>Formal Collection</h3>
+            <p>Our formal collection offers sophisticated and elegant attire for special occasions, business meetings, and formal events. Each piece is meticulously crafted to ensure a perfect fit and premium look.</p>
+            <p>From tailored suits to elegant dresses, this collection features timeless designs that exude confidence and professionalism.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="summer-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Summer Collection" class="modal-image">
+            <h3>Summer Collection</h3>
+            <p>Our summer collection features bright colors, lightweight fabrics, and breezy designs perfect for warm weather. Stay cool and stylish with our range of summer essentials.</p>
+            <p>From flowy dresses to comfortable shorts and breathable shirts, this collection has everything you need for your summer wardrobe.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+    
+    <div class="modal" id="winter-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img src="https://i.pinimg.com/736x/2a/f7/21/2af72125f79fba8cbda35be48d0beeca.jpg" class="modal-image">
+            <h3>Winter Collection</h3>
+            <p>Our winter collection offers cozy and warm clothing perfect for the colder months. Stay comfortable and stylish with our range of winter essentials.</p>
+            <p>From warm sweaters to insulated jackets and comfortable boots, this collection has everything you need to brave the winter weather in style.</p>
+            <a href="#" class="btn">Shop Collection</a>
+        </div>
+    </div>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        mobileMenuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Morphic shapes animation
+        document.addEventListener('mousemove', function(e) {
+            const shapes = document.querySelectorAll('.shape');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            shapes.forEach(shape => {
+                const speed = parseFloat(shape.getAttribute('data-speed')) || 5;
+                const xOffset = (x - 0.5) * speed;
+                const yOffset = (y - 0.5) * speed;
+                
+                
+            });
+        });
+
+        // Modal functionality
+        const modalTriggers = document.querySelectorAll('.bento-item');
+        const modals = document.querySelectorAll('.modal');
+        const closeButtons = document.querySelectorAll('.modal-close');
+        
+        modalTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const modalId = trigger.getAttribute('data-modal') + '-modal';
+                document.getElementById(modalId).classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        
+        closeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                modals.forEach(modal => modal.classList.remove('active'));
+                document.body.style.overflow = 'auto';
+            });
+        });
+        
+        modals.forEach(modal => {
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+
+        // Form submission
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+            });
+        }
+        
+        // Initialize when page loads
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+            
+            // Animate shapes on load
+            const shapes = document.querySelectorAll('.shape');
+            shapes.forEach((shape, index) => {
+                shape.setAttribute('data-speed', (index + 1) * 2);
+                shape.style.transition = 'transform 0.5s ease-out';
+            });
+            
+            // Add scroll animations
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        if (entry.target.classList.contains('bento-item')) {
+                            if (entry.target === document.querySelector('.bento-item:nth-child(2)')) {
+                                // Shoes - fade in
+                                entry.target.classList.add('fade-in');
+                            } else {
+                                // Others - slide in
+                                entry.target.classList.add('animate');
+                            }
+                        } else {
+                            entry.target.classList.add('animate');
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all elements that need animation
+            document.querySelectorAll('.bento-item, .product-card, .footer-logo, .footer-social, .copyright').forEach(el => {
+                observer.observe(el);
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
